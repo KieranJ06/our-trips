@@ -308,10 +308,10 @@ img { max-width: 100%; display: block; }
 .trip-content h3 {
   font-family: var(--font-display);
   font-weight: 500;
-  font-size: 1.0rem;
-   font-style: italic;
+  font-size: 1.2rem;
+  font-style: italic;
   color: var(--ink);
-  margin: 2.5rem 0 1rem;
+  margin: 1.5rem 0 1rem;
 }
 
 .route-stops {
