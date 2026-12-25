@@ -833,3 +833,22 @@ img { max-width: 100%; display: block; }
   object-fit: cover;
   border-radius: 4px;
 }
+
+.trip-weather {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 500;
+  padding: 0.4rem 0.75rem;
+  border-radius: 999px;
+  background: var(--surface);
+  color: var(--ink);
+  margin: 0.5rem 0 1rem;
+}
+
+.trip-weather .weather-icon {
+  font-size: 1.1rem;
+  line-height: 1;
+}
