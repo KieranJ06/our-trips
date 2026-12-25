@@ -853,3 +853,15 @@ img { max-width: 100%; display: block; }
   font-size: 1.2rem;
   line-height: 1;
 }
+
+.trip-day-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.trip-day-header h2 {
+  margin: 0;
+}
